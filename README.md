@@ -25,9 +25,3 @@ To become a data-driven problem solver in the finance or technology sector, leve
 
 📫 **Let’s Connect:**  
 - LinkedIn: [linkedin.com/in/arielboyd](https://linkedin.com/in/arielboyd)  
-
-
-
-
-<!GitHub stats from https://github.com/anuraghazra/github-readme-stats -->
-[![Ariel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=arielboyd1&theme=tokyonight&show_icons=true)
