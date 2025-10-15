@@ -11,10 +11,6 @@ I’m passionate about using data to uncover insights, build predictive models, 
 - SQL & Data Visualization  
 - Applied Projects in Scientific Computation and Algorithm Design  
 
-📊 **GitHub Stats**  
-<!-- GitHub stats generated using https://github.com/anuraghazra/github-readme-stats -->
-[![Ariel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=arielboyd1&theme=tokyonight&show_icons=true)](https://github.com/arielboyd1)
-
 🌱 **What I’m Currently Learning:**  
 - Data Structures & Algorithm Analysis  
 - Applied Machine Learning Techniques  
@@ -24,4 +20,9 @@ I’m passionate about using data to uncover insights, build predictive models, 
 To become a data-driven problem solver in the finance or technology sector, leveraging analytics to improve decision-making and efficiency.
 
 📫 **Let’s Connect:**  
-- LinkedIn: [linkedin.com/in/arielboyd](https://linkedin.com/in/arielboyd)  
+- LinkedIn: [linkedin.com/in/arielboyd](https://linkedin.com/in/arielboyd)
+
+📊 **GitHub Stats**  
+<!-- GitHub stats generated using https://github.com/anuraghazra/github-readme-stats -->
+[![Ariel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=arielboyd1&theme=tokyonight&show_icons=true)](https://github.com/arielboyd1)
+
